@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git remote add origin https://github.com/han4630/my-game.git)",
+      "Bash(git branch -m master main)",
+      "Bash(git push -u origin main)",
+      "Bash(rojo --version)",
+      "Bash(aftman --version)",
+      "Bash(echo $PATH)",
+      "Bash(powershell.exe -Command \"[Environment]::GetEnvironmentVariable\\(''PATH'',''User''\\)\")"
+    ]
+  }
+}
